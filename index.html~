@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Study Buddy</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 40px;
+    }
+    input, button {
+      padding: 10px;
+      margin: 10px;
+      width: 300px;
+      border-radius: 8px;
+      border: none;
+    }
+    button {
+      background: #6366f1;
+      color: white;
+      cursor: pointer;
+    }
+    #output {
+      margin-top: 20px;
+      padding: 20px;
+      background: #1e293b;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>AI Study Buddy</h1>
+  <p>Learn Smarter, Not Harder</p>
+
+  <input type="text" id="topic" placeholder="Enter topic..." />
+  <br>
+  <button onclick="getExplanation()">Explain</button>
+
+  <div id="output"></div>
+
+  <script src="index.js"></script>
+</body>
+</html>
