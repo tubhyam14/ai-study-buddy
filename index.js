@@ -4,7 +4,7 @@ async function getExplanation() {
 
   output.innerHTML = "Loading...";
 
-  const API_KEY = "AIzaSyAJaRiL9K4v2d89Zq1wQjDqXFEGY9NPVV8";
+  const API_KEY = "AIzaSyBCUkoA3VfnuNBwjfgMi8cYeg2_qtT-NQY";
 
   try {
     const response = await fetch(
